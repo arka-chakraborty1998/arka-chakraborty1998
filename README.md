@@ -22,13 +22,6 @@ Before graduate school I earned a BSc in Industrial Engineering (Supply Chain) f
 - Somvanshi, S., Islam, M. M., Rafe, A., Tusti, A. G., **Chakraborty, A.**, Baitullah, A., et al. (2026). Bridging the black box: A survey on mechanistic interpretability in AI. *ACM Computing Surveys*, 58(8), 1–35. [Link](https://dl.acm.org/doi/10.1145/3787104)
 - **Chakraborty, A.**, Al Amin, M., & Baldacci, R. (2023). Analysis of internal factors of green supply chain management: An interpretive structural modeling approach. *Cleaner Logistics and Supply Chain*, 7, 100099. [Link](https://www.sciencedirect.com/science/article/pii/S2772390923000082)
 
-### Research projects
-
-- **NCHRP 17-113**: bringing the Safe System Approach into the NCHRP Report 500 safety guides
-- **BTSCRP BTS-42**: guidelines for automated traffic enforcement programs
-- **TxDOT 0-7265**: safety effects of emerging vehicle technologies (ADAS, automatic emergency braking, connected vehicles)
-- **Minnesota DOT**: roadside features and pedestrian safety on low- and intermediate-speed roads
-- **SafeMake**: digital twin and computer-vision PPE detection for makerspace safety
 
 ### Tools
 
